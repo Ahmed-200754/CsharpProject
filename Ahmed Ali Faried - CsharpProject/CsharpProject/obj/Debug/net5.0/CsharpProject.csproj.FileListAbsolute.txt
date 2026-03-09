@@ -1,0 +1,15 @@
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\bin\Debug\net5.0\CsharpProject.exe
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\bin\Debug\net5.0\CsharpProject.deps.json
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\bin\Debug\net5.0\CsharpProject.runtimeconfig.json
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\bin\Debug\net5.0\CsharpProject.runtimeconfig.dev.json
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\bin\Debug\net5.0\CsharpProject.dll
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\bin\Debug\net5.0\CsharpProject.pdb
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\obj\Debug\net5.0\CsharpProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\obj\Debug\net5.0\CsharpProject.AssemblyInfoInputs.cache
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\obj\Debug\net5.0\CsharpProject.AssemblyInfo.cs
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\obj\Debug\net5.0\CsharpProject.csproj.CoreCompileInputs.cache
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\obj\Debug\net5.0\CsharpProject.dll
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\obj\Debug\net5.0\refint\CsharpProject.dll
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\obj\Debug\net5.0\CsharpProject.pdb
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\obj\Debug\net5.0\CsharpProject.genruntimeconfig.cache
+C:\Ahmed\Depi tasks\Csharp\Ahmed Ali Faried - CsharpProject\CsharpProject\obj\Debug\net5.0\ref\CsharpProject.dll
